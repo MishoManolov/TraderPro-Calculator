@@ -183,3 +183,5 @@ Live brokerage balance sync is intentionally deferred. IBKR has no simple embedd
 ## Where the original design rationale lives
 
 The full architecture writeup (message contracts, build milestones, alternatives considered) was produced as a plan-mode document during initial development. This file and `README.md` are the durable summary — keep them updated as the source of truth going forward rather than relying on that session-local plan file.
+
+@AGENTS.md
